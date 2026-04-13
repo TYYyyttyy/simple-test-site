@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>个人测试网站</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- 首页介绍部分 -->
+      <section id="intro-section">
+        <h1>个人小测试</h1>
+        <p>欢迎参与我们的简易测试！回答几道题目，我们会随机给出一个结果，趣味性为主哦。</p>
+        <button id="start-button">开始测试</button>
+      </section>
+
+      <!-- 测试题目部分 -->
+      <section id="quiz-section" class="hidden">
+        <div id="question-container">
+          <h2 id="question-text"></h2>
+          <div id="options-container"></div>
+        </div>
+        <div id="progress">第 <span id="current-question">1</span> / <span id="total-questions">0</span> 题</div>
+      </section>
+
+      <!-- 结果显示部分 -->
+      <section id="result-section" class="hidden">
+        <h2>你的测试结果是：</h2>
+        <p id="result-text"></p>
+        <button id="restart-button">再测一次</button>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
